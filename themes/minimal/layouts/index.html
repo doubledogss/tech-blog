@@ -1,0 +1,15 @@
+{{ define "main" }}
+<section class="hero">
+  <h1>{{ site.Params.description }}</h1>
+  <p>记录 AI Agent、开发工具与工程实践的深度文章。</p>
+</section>
+<h2>最新文章</h2>
+<ul class="post-list">
+  {{ range first 10 .Site.RegularPages }}
+  <li>
+    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    <span class="post-date">{{ .Date.Format "2006-01-02" }}</span>
+  </li>
+  {{ end }}
+</ul>
+{{ end }}
