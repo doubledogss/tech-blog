@@ -1,0 +1,18 @@
+baseURL = "https://doubledogss.github.io/tech-blog/"
+languageCode = "zh-cn"
+title = "Doubledogss 技术博客"
+theme = "minimal"
+enableRobotsTXT = true
+
+[params]
+  description = "AI Agent、开发工具与工程实践"
+
+[menu]
+  [[menu.main]]
+    name = "首页"
+    pageRef = "/"
+    weight = 1
+  [[menu.main]]
+    name = "归档"
+    pageRef = "/posts"
+    weight = 2
